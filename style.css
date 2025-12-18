@@ -1,0 +1,92 @@
+* { 
+    margin: 0;
+    padding: 0;
+    position: relative;
+    font-family: "Raleway", sans-serif;
+}
+body {
+        background-color: hsl(229, 57%, 11%);
+    }
+.first-container {
+        background-color: hsl(228, 56%, 26%);
+        width: 400px;
+        height: 250px;
+        border-radius: 10px 80px 10px 10px;
+    }
+.logo {
+    left: 40px;
+    top: 50px;
+}
+.figures {
+    display: flex;
+}
+.fig1,.fig2,.fig3 {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(229, 57%, 11%);
+    top: 90px;
+    left: 40px;
+}
+.fig2 {
+    left: 60px;
+}
+.fig3 {
+    left: 80px;
+}
+.first-container {
+    left: 430px;
+    top: 320px;
+}
+.second-container {
+    background-color: hsl(228, 56%, 26%);
+    width: 570px;
+    height: 200px;
+    border-radius: 15px;
+    top: 120px;
+    left: 860px;
+}
+.text1 {
+    color: white;
+    top: 50px;
+    left: 20px;
+}
+.line1 {
+    position: absolute;
+    background-color: hsl(229, 57%, 11%);
+    width: 500px;
+    height: 20px;
+    border-radius: 15px;
+    left: 20px;
+    top: 80px;
+}.line2 {
+     position: absolute;
+     background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+     width: 400px;
+     height: 14px;
+     border-radius: 15px;
+     left: 24px;
+     top: 82.7px;
+ }
+ .dot {
+     background-color: white;
+     width: 12px;
+     height: 12px;
+     border-radius: 50%;
+     top: 1px;
+     left: 385px;
+ }
+ .text2 {
+     color: white;
+     top: 90px;
+     left: 20px;
+ }
+.text3 {
+    color: white;
+    top: 70px;
+    left: 450px;
+}
+
